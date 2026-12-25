@@ -1,6 +1,1 @@
-version: 0.1.1
-update: A new version is out:
-- faster stutter
-- new preset styles
-Contact admin to get it.
-notes: Welcome to the Tag Stutter Generator! New tag presets drop every Friday on tagpresets.com /
+mam ejt do Kudowy si vyhonit natocit?:D
