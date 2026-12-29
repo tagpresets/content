@@ -1,27 +1,11 @@
-Something New
-https://www.youtube.com/watch?v=FGXEuFrcxw8
-🔥 New drop: 808 Stutter Pack is out!
-images/new-drop.png (https://tagpresets.com)
-40 fresh stutter presets made for producer tags. Grab it at tagpresets.com
-(Click the banner above to open the shop.)
-
-How it sounds:
-images/stutter.gif
-
-- load your tag, pick a preset, hit Generate
-- save the MP3 and drop it on your beats
-
 Holiday sale: 30% off all tag packs until January 5.
 Questions? Visit www.tagpresets.com
 
 1. Actual Image (not clickable)
-https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx9vCvZa3Nw6hhPQBe1jpZJ86mf2uDFZNDHmuBSGazTg&s=10
+https://i.imghippo.com/files/FwTN6742AsY.png
 
 2. Simple Link
 https://pixabay.com/vectors/cat-animal-pet-nature-kitty-meow-9645024/
 
 3. Clickable web image (opens the Pixabay page)
 https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSx9vCvZa3Nw6hhPQBe1jpZJ86mf2uDFZNDHmuBSGazTg&s=10 (https://pixabay.com/vectors/cat-animal-pet-nature-kitty-meow-9645024/)
-
-4. Clickable repo image (opens tagpresets.com)
-images/stutter.gif (tagpresets.com)
